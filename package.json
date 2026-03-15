@@ -1,0 +1,30 @@
+{
+  "name": "local-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --import tsx src/commands/dev.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/commands/start.js",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "login": "node --import tsx src/commands/login.ts",
+    "status": "node --import tsx src/commands/status.ts",
+    "dry-run": "node --import tsx src/commands/dev.ts --dry-run"
+  },
+  "dependencies": {
+    "pino": "^9.3.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.11.1",
+    "@types/node": "^22.7.4",
+    "eslint": "^9.11.1",
+    "prettier": "^3.3.3",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2",
+    "typescript-eslint": "^8.8.1",
+    "vitest": "^2.1.1"
+  }
+}
